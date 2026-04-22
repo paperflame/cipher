@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cipher De-Text</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="mainPage">
+    <h1>Cipher De-Text</h1>
+
+    <div class="mode">
+        <label><input type="radio" name="mode" value="encode" checked> Encode</label>
+        <label><input type="radio" name="mode" value="decode"> Decode</label>
+    </div>
+
+    <label>Separator</label>
+    <input type="text" id="sep" value="#">
+
+    <textarea id="text" placeholder="Enter text..."></textarea>
+
+    <div class="buttons">
+        <button onclick="run()">Run</button>
+        <button onclick="copyText()">Copy</button>
+        <button onclick="pasteText()">Paste</button>
+        <button onclick="clearText()">Clear</button>
+        <button onclick="openHistory()">History</button>
+    </div>
+</div>
+
+<!-- HISTORY PAGE -->
+<div class="container hidden" id="historyPage">
+    <h1>History</h1>
+    <div id="historyList"></div>
+    <button onclick="backToMain()">Back</button>
+</div>
+
+<div id="toast">Copied!</div>
+
+<script src="script.js"></script>
+</body>
+</html>
